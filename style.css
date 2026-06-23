@@ -152,7 +152,7 @@ nav ul li a:hover{
 
 /* SECTIONS */
 .sectioncolor{
-  background-color:whitesmoke;
+  background-color: #8b6b51;
 } 
 
 section{
@@ -245,6 +245,9 @@ section{
   flex-direction:column;
   gap:20px;
 }
+ .contact-color {
+  background-color: #8b6b51;
+ }
 
 .contact-form input,
 .contact-form textarea{
@@ -261,18 +264,11 @@ section{
   resize:none;
 }
 .contact {
-  background-color: rgb(116, 108, 94);
+  background-color:#8b6b51;
+  color
 }
 
 /* FOOTER */
-
-footer{
-  padding:30px;
-  text-align:center;
-  background:#0b0b0b;
-  color:#8b6b51;
-}
-
 /* MOBILE */
 
 @media(max-width:768px){
@@ -302,7 +298,7 @@ footer{
     }
 
     body{
-      background:#ffffff;
+      background:#8b6b51;
       color:rgb(255, 235, 235);
       overflow-x:hidden;
     }
@@ -403,6 +399,8 @@ footer{
     .section-title{
       text-align:center;
       margin-bottom:60px;
+      color:#8b6b51;
+    background-color:#8b6b51; 
     }
 
     .section-title h2{
@@ -447,7 +445,7 @@ footer{
     
 
     .bigcolor{
-  background-color: whitesmoke;
+  background-color: #8b6b51;
 }
     .about{
       display:grid;
@@ -474,7 +472,7 @@ footer{
 
     /* MENU */
       .menucolor{
-  background-color:  whitesmoke;
+  background-color:  #8b6b51;
       }
 
     .menu-grid{
@@ -484,7 +482,7 @@ footer{
     }
 
     .menu-card{
-      background:white;
+      background:rgb(224, 221, 202);
       padding:25px;
       border-radius:18px;
       transition:0.3s;
@@ -535,7 +533,7 @@ footer{
 
     /* CONTACT */
     .contact{
-    background-color: whitesmoke;
+    background-color: #8b6b51;
     }
 
     .contact{
@@ -625,6 +623,7 @@ body {
   margin-left: 5px;
   height: 800px;
   border-radius: 3%;
+  background-color: #8b6b51;
 }
 .visually-hidden{
   color: white;
@@ -632,5 +631,5 @@ body {
 
 
 .text-color{
-  background-color: #ccc;
+  text-size-adjust: 20px;
 }
